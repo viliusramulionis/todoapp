@@ -14,6 +14,7 @@ PAGE = """
     body { font-family: sans-serif; max-width: 400px; margin: 40px auto; }
     li { margin: 6px 0; }
     .done { text-decoration: line-through; color: gray; }
+    button { background: red; color: white; }
   </style>
 </head>
 <body>
